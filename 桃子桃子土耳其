@@ -4,94 +4,79 @@ allow-lan: true
 mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
-
-dns:
-  enable: true
-  ipv6: false
-  default-nameserver:
-    - 223.5.5.5
-    - 114.114.114.114
-  nameserver:
-    - https://dns.alidns.com/dns-query
-    - https://doh.pub/dns-query
-
+proxies:
+  - name: tr01
+    type: socks5
+    server: 106.75.134.163
+    port: '880'
+    username: eb6a758d-6f50924f-rand
+    password: wifi-tr---
+    udp: true
+  - name: tr02
+    type: socks5
+    server: 106.75.134.163
+    port: '881'
+    username: eb6a758d-6f50924f-rand
+    password: wifi-tr---
+    udp: true
+  - name: tr03
+    type: socks5
+    server: 106.75.134.163
+    port: '882'
+    username: eb6a758d-6f50924f-rand
+    password: wifi-tr---
+    udp: true
+  - name: tr04
+    type: socks5
+    server: 106.75.134.163
+    port: '883'
+    username: eb6a758d-6f50924f-rand
+    password: wifi-tr---
+    udp: true
+  - name: tr05
+    type: socks5
+    server: 106.75.134.163
+    port: '884'
+    username: eb6a758d-6f50924f-rand
+    password: wifi-tr---
+    udp: true
 proxy-providers:
   机场:
     type: http
-    url: "https://1.mjjcloud.top/opus/gAkZoweVsTLa7R7d?ch=1"
+    url: https://1.mjjcloud.top/opus/gAkZoweVsTLa7R7d?ch=1
     interval: 86400
     path: ./proxy_provider/jc.yaml
-    udp: true
+    udp: false
     health-check:
       enable: true
       interval: 600
       url: http://connectivitycheck.platform.hicloud.com/generate_204
-
-proxies:
-  - name: "土耳其_1"
-    type: socks5
-    server: 106.75.134.163
-    port: 880
-    username: "eb6a758d-6f50924f-rand"
-    password: "wifi-tr---"
-    dialer-proxy: "机场中转"
-    udp: true
-  - name: "土耳其_2"
-    type: socks5
-    server: 106.75.134.163
-    port: 881
-    username: "eb6a758d-6f50924f-rand"
-    password: "wifi-tr---"
-    dialer-proxy: "机场中转"
-    udp: true
-  - name: "土耳其_3"
-    type: socks5
-    server: 106.75.134.163
-    port: 882
-    username: "eb6a758d-6f50924f-rand"
-    password: "wifi-tr---"
-    dialer-proxy: "机场中转"
-    udp: true
-  - name: "土耳其_4"
-    type: socks5
-    server: 106.75.134.163
-    port: 883
-    username: "eb6a758d-6f50924f-rand"
-    password: "wifi-tr---"
-    dialer-proxy: "机场中转"
-    udp: true
-  - name: "土耳其_5"
-    type: socks5
-    server: 106.75.134.163
-    port: 884
-    username: "eb6a758d-6f50924f-rand"
-    password: "wifi-tr---"
-    dialer-proxy: "机场中转"
-    udp: true
-
 proxy-groups:
-  - name: "机场中转"
-    type: select
+  - name: 主线路
+    proxies:
+      - DIRECT
+      - 谷歌
     use:
-      - "机场"
-  - name: "付款"
+      - 机场
     type: select
+    disable-udp: true
+    health-check:
+      enable: true
+      interval: 600
+      url: http://connectivitycheck.platform.hicloud.com/generate_204
+  - name: 谷歌
     proxies:
-      - "土耳其_1"
-      - "土耳其_2"
-      - "土耳其_3"
-      - "土耳其_4"
-      - "土耳其_5"
-      - "机场中转"
-      - DIRECT
-
-  - name: "主线路"
+      - tr01
+      - tr02
+      - tr03
+      - tr04
+      - tr05
     type: select
-    proxies:
-      - "付款"
-      - "机场中转"
-      - DIRECT
-
+    disable-udp: false
+    health-check:
+      enable: true
+      interval: 600
+      url: http://connectivitycheck.platform.hicloud.com/generate_204
 rules:
     - DOMAIN-SUFFIX,gvt1.com,机场中转
     - DOMAIN-SUFFIX,gvt2.com,机场中转
