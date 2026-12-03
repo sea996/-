@@ -78,16 +78,16 @@ proxy-groups:
       interval: 600
       url: http://connectivitycheck.platform.hicloud.com/generate_204
 rules:
-    - DOMAIN-SUFFIX,gvt1.com,机场中转
-    - DOMAIN-SUFFIX,gvt2.com,机场中转
-    - DOMAIN-SUFFIX,gvt3.com,机场中转
-    - DOMAIN-SUFFIX,gvt6.com,机场中转
-    - DOMAIN-KEYWORD,play-lh.googleusercontent.com,机场中转
-    - DOMAIN-SUFFIX,signin.ea.com,机场中转
-    - DOMAIN-SUFFIX,accounts.ea.com,机场中转
-    - DOMAIN-SUFFIX,ea.com,机场中转
-    - DOMAIN-SUFFIX,eajoy.com,机场中转
-    - DOMAIN-SUFFIX,ea-services.com,机场中转
+    - DOMAIN-SUFFIX,gvt1.com,主线路
+    - DOMAIN-SUFFIX,gvt2.com,主线路
+    - DOMAIN-SUFFIX,gvt3.com,主线路
+    - DOMAIN-SUFFIX,gvt6.com,主线路
+    - DOMAIN-KEYWORD,play-lh.googleusercontent.com,主线路
+    - DOMAIN-SUFFIX,signin.ea.com,主线路
+    - DOMAIN-SUFFIX,accounts.ea.com,主线路
+    - DOMAIN-SUFFIX,ea.com,主线路
+    - DOMAIN-SUFFIX,eajoy.com,主线路
+    - DOMAIN-SUFFIX,ea-services.com,主线路
     - DOMAIN,pay.google.com,付款
     - DOMAIN,payments.google.com,付款
     - DOMAIN,wallet.google.com,付款
@@ -126,4 +126,4 @@ rules:
     - DOMAIN-SUFFIX,acs.cupdapp.cn,付款
     - DOMAIN-KEYWORD,iap-pay-dra.cloud.huawei,付款
     - DOMAIN,ipip.la,付款
-    - MATCH,机场中转
+    - MATCH,主线路
