@@ -1,0 +1,279 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: Rule
+log-level: info
+external-controller: 127.0.0.1:9090
+
+dns:
+  enable: true
+  ipv6: false
+  default-nameserver:
+    - 223.5.5.5
+    - 114.114.114.114
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+
+proxy-providers:
+  机场:
+    type: http
+    url: "https://1.mjjcloud.top/opus/gAkZoweVsTLa7R7d?ch=1"
+    interval: 86400
+    path: ./proxy_provider/jc.yaml
+    udp: true
+    health-check:
+      enable: true
+      interval: 600
+      url: http://connectivitycheck.platform.hicloud.com/generate_204
+
+proxies:
+  - name: "tr_1"
+    type: socks5
+    server: 106.75.134.163
+    port: 1000
+    username: "09843e42-6292d2e3-0e9fde"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_2"
+    type: socks5
+    server: 106.75.134.163
+    port: 1001
+    username: "09843e42-6292d2e3-d5faf7"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_3"
+    type: socks5
+    server: 106.75.134.163
+    port: 1002
+    username: "09843e42-6292d2e3-740ef7"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_4"
+    type: socks5
+    server: 106.75.134.163
+    port: 1003
+    username: "09843e42-6292d2e3-85dc28"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_5"
+    type: socks5
+    server: 106.75.134.163
+    port: 1004
+    username: "09843e42-6292d2e3-4b12fe"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_6"
+    type: socks5
+    server: 106.75.134.163
+    port: 1005
+    username: "09843e42-6292d2e3-033567"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_7"
+    type: socks5
+    server: 106.75.134.163
+    port: 1006
+    username: "09843e42-6292d2e3-2ef8b4"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_8"
+    type: socks5
+    server: 106.75.134.163
+    port: 1007
+    username: "09843e42-6292d2e3-138b6a"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_9"
+    type: socks5
+    server: 106.75.134.163
+    port: 1008
+    username: "09843e42-6292d2e3-db1460"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_10"
+    type: socks5
+    server: 106.75.134.163
+    port: 1009
+    username: "09843e42-6292d2e3-b7cd15"
+    password: "wifi-tr-30-34-"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_11"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-e1gcg5cc"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_12"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-1kd0a8fb"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_13"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-gcc3a4kc"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_14"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-08721jk2"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_15"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-1hdcj99a"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_16"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-i823f7ei"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_17"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-c68fah39"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_18"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-afbf3g20"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_19"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-8jjjh6kh"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "tr_20"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-sid-eefcg59b"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+
+proxy-groups:
+  - name: "机场中转"
+    type: select
+    use:
+      - "机场"
+  - name: "付款"
+    type: select
+    proxies:
+      - "tr_1"
+      - "tr_2"
+      - "tr_3"
+      - "tr_4"
+      - "tr_5"
+      - "tr_6"
+      - "tr_7"
+      - "tr_8"
+      - "tr_9"
+      - "tr_10"
+      - "tr_11"
+      - "tr_12"
+      - "tr_13"
+      - "tr_14"
+      - "tr_15"
+      - "tr_16"
+      - "tr_17"
+      - "tr_18"
+      - "tr_19"
+      - "tr_20"
+      - "机场中转"
+      - DIRECT
+
+  - name: "主线路"
+    type: select
+    proxies:
+      - "付款"
+      - "机场中转"
+      - DIRECT
+
+rules:
+    - DOMAIN-SUFFIX,gvt1.com,机场中转
+    - DOMAIN-SUFFIX,gvt2.com,机场中转
+    - DOMAIN-SUFFIX,gvt3.com,机场中转
+    - DOMAIN-SUFFIX,gvt6.com,机场中转
+    - DOMAIN-KEYWORD,play-lh.googleusercontent.com,机场中转
+    - DOMAIN-SUFFIX,signin.ea.com,机场中转
+    - DOMAIN-SUFFIX,accounts.ea.com,机场中转
+    - DOMAIN-SUFFIX,ea.com,机场中转
+    - DOMAIN-SUFFIX,eajoy.com,机场中转
+    - DOMAIN-SUFFIX,ea-services.com,机场中转
+    - DOMAIN,pay.google.com,付款
+    - DOMAIN,payments.google.com,付款
+    - DOMAIN,wallet.google.com,付款
+    - DOMAIN-SUFFIX,pay.google,付款
+    - DOMAIN-SUFFIX,wallet.google,付款
+    - DOMAIN-KEYWORD,playbilling,付款
+    - DOMAIN-KEYWORD,googlepay,付款
+    - DOMAIN-KEYWORD,inappbilling,付款
+    - DOMAIN-KEYWORD,checkout,付款
+    - DOMAIN-KEYWORD,payment,付款
+    - DOMAIN-KEYWORD,billing,付款
+    - DOMAIN-KEYWORD,redeem,付款
+    - DOMAIN,accounts.google.com,付款
+    - DOMAIN,families.google.com,付款
+    - DOMAIN,myaccount.google.com,付款
+    - DOMAIN-KEYWORD,families.google,付款
+    - DOMAIN,passkeys.google.com,付款
+    - DOMAIN,policies.google.com,付款
+    - DOMAIN,play.google.com,付款
+    - DOMAIN-KEYWORD,play.googleapis.com,付款
+    - DOMAIN-KEYWORD,play-fe.googleapis.com,付款
+    - DOMAIN-SUFFIX,google.com,付款
+    - DOMAIN-SUFFIX,googleapis.com,付款
+    - DOMAIN-SUFFIX,googleusercontent.com,付款
+    - DOMAIN-SUFFIX,gstatic.com,付款
+    - DOMAIN-SUFFIX,g.co,付款
+    - DOMAIN-SUFFIX,ggpht.com,付款
+    - DOMAIN-SUFFIX,android.com,付款
+    - DOMAIN,mtalk.google.com,付款
+    - DOMAIN-SUFFIX,firebaseio.com,付款
+    - DOMAIN-KEYWORD,googleapis.cn,付款
+    - DOMAIN-KEYWORD,gmail,付款
+    - DOMAIN,ping0.cc,付款
+    - DOMAIN,sspanel.net,付款
+    - DOMAIN-KEYWORD,orders-dra.iap.cloud.huawei,付款
+    - DOMAIN-SUFFIX,acs.cupdapp.cn,付款
+    - DOMAIN-KEYWORD,iap-pay-dra.cloud.huawei,付款
+    - DOMAIN,ipip.la,付款
+    - MATCH,机场中转
