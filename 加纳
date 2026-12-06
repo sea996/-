@@ -45,7 +45,7 @@ proxy-groups:
   - name: "礼品卡付款"
     type: select
     proxies:
-      - "埃及"
+      - "加纳"
       - "机场中转"
       - DIRECT
 
