@@ -1,0 +1,182 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+dns:
+  enable: true
+  listen: 0.0.0.0:1053
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+
+proxy-providers:
+  my_airport:
+    type: http
+    url: "https://h9r1q.no-mad-sub.one/link/Z7v9bsLFqKWZDL81?clash=3&extend=1"
+    interval: 86400
+    path: ./my_airport.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: http://www.gstatic.com/generate_204
+
+proxies:
+  - { name: "5500", type: socks5, server: 192.168.2.2, port: 5500, udp: false }
+  - { name: "5501", type: socks5, server: 192.168.2.2, port: 5501, udp: false }
+  - { name: "5502", type: socks5, server: 192.168.2.2, port: 5502, udp: false }
+  - { name: "5503", type: socks5, server: 192.168.2.2, port: 5503, udp: false }
+  - { name: "5504", type: socks5, server: 192.168.2.13, port: 5504, udp: false }
+  - { name: "5505", type: socks5, server: 192.168.2.13, port: 5505, udp: false }
+  - { name: "5506", type: socks5, server: 192.168.2.13, port: 5506, udp: false }
+  - { name: "5507", type: socks5, server: 192.168.2.13, port: 5507, udp: false }
+  - { name: "5508", type: socks5, server: 192.168.2.13, port: 5508, udp: false }
+  - { name: "5509", type: socks5, server: 192.168.2.13, port: 5509, udp: false }
+  - { name: "5510", type: socks5, server: 192.168.2.13, port: 5510, udp: false }
+  - { name: "5511", type: socks5, server: 192.168.2.13, port: 5511, udp: false }
+  - { name: "5512", type: socks5, server: 192.168.2.13, port: 5512, udp: false }
+  - { name: "5513", type: socks5, server: 192.168.2.13, port: 5513, udp: false }
+  - { name: "5514", type: socks5, server: 192.168.2.13, port: 5514, udp: false }
+  - { name: "5515", type: socks5, server: 192.168.2.13, port: 5515, udp: false }
+  - { name: "5516", type: socks5, server: 192.168.2.13, port: 5516, udp: false }
+  - { name: "5517", type: socks5, server: 192.168.2.13, port: 5517, udp: false }
+  - { name: "5518", type: socks5, server: 192.168.2.13, port: 5518, udp: false }
+  - { name: "5519", type: socks5, server: 192.168.2.13, port: 5519, udp: false }
+  - { name: "5520", type: socks5, server: 192.168.2.13, port: 5520, udp: false }
+  - { name: "5521", type: socks5, server: 192.168.2.13, port: 5521, udp: false }
+  - { name: "5522", type: socks5, server: 192.168.2.13, port: 5522, udp: false }
+  - { name: "5523", type: socks5, server: 192.168.2.13, port: 5523, udp: false }
+  - { name: "5524", type: socks5, server: 192.168.2.13, port: 5524, udp: false }
+  - { name: "5525", type: socks5, server: 192.168.2.13, port: 5525, udp: false }
+  - { name: "5526", type: socks5, server: 192.168.2.13, port: 5526, udp: false }
+  - { name: "5527", type: socks5, server: 192.168.2.13, port: 5527, udp: false }
+  - { name: "5528", type: socks5, server: 192.168.2.13, port: 5528, udp: false }
+  - { name: "5529", type: socks5, server: 192.168.2.13, port: 5529, udp: false }
+  - { name: "5530", type: socks5, server: 192.168.2.13, port: 5530, udp: false }
+  - { name: "5531", type: socks5, server: 192.168.2.13, port: 5531, udp: false }
+  - { name: "5532", type: socks5, server: 192.168.2.13, port: 5532, udp: false }
+  - { name: "5533", type: socks5, server: 192.168.2.13, port: 5533, udp: false }
+  - { name: "5534", type: socks5, server: 192.168.2.13, port: 5534, udp: false }
+  - { name: "5535", type: socks5, server: 192.168.2.13, port: 5535, udp: false }
+  - { name: "5536", type: socks5, server: 192.168.2.13, port: 5536, udp: false }
+  - { name: "5537", type: socks5, server: 192.168.2.13, port: 5537, udp: false }
+  - { name: "5538", type: socks5, server: 192.168.2.13, port: 5538, udp: false }
+  - { name: "5539", type: socks5, server: 192.168.2.13, port: 5539, udp: false }
+  - { name: "5540", type: socks5, server: 192.168.2.13, port: 5540, udp: false }
+  - { name: "5541", type: socks5, server: 192.168.2.13, port: 5541, udp: false }
+  - { name: "5542", type: socks5, server: 192.168.2.13, port: 5542, udp: false }
+  - { name: "5543", type: socks5, server: 192.168.2.13, port: 5543, udp: false }
+  - { name: "5544", type: socks5, server: 192.168.2.13, port: 5544, udp: false }
+  - { name: "5545", type: socks5, server: 192.168.2.13, port: 5545, udp: false }
+  - { name: "5546", type: socks5, server: 192.168.2.13, port: 5546, udp: false }
+  - { name: "5547", type: socks5, server: 192.168.2.13, port: 5547, udp: false }
+  - { name: "5548", type: socks5, server: 192.168.2.13, port: 5548, udp: false }
+  - { name: "5549", type: socks5, server: 192.168.2.13, port: 5549, udp: false }
+
+proxy-groups:
+  - name: "礼品卡付款"
+    type: select
+    proxies:
+      - "5500"
+      - "5501"
+      - "5502"
+      - "5503"
+      - "5504"
+      - "5505"
+      - "5506"
+      - "5507"
+      - "5508"
+      - "5509"
+      - "5510"
+      - "5511"
+      - "5512"
+      - "5513"
+      - "5514"
+      - "5515"
+      - "5516"
+      - "5517"
+      - "5518"
+      - "5519"
+      - "5520"
+      - "5521"
+      - "5522"
+      - "5523"
+      - "5524"
+      - "5525"
+      - "5526"
+      - "5527"
+      - "5528"
+      - "5529"
+      - "5530"
+      - "5531"
+      - "5532"
+      - "5533"
+      - "5534"
+      - "5535"
+      - "5536"
+      - "5537"
+      - "5538"
+      - "5539"
+      - "5540"
+      - "5541"
+      - "5542"
+      - "5543"
+      - "5544"
+      - "5545"
+      - "5546"
+      - "5547"
+      - "5548"
+      - "5549"
+
+  - name: "机场分流"
+    type: select
+    use:
+      - my_airport
+    proxies:
+      - DIRECT
+
+rules:
+  # 0. 屏蔽 QUIC (UDP 443) 与常见公共 DNS / DoH，防止绕过代理泄漏真实出口
+  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
+  - DOMAIN,dns.google,REJECT
+  - DOMAIN,dns.google.com,REJECT
+  - DOMAIN,cloudflare-dns.com,REJECT
+  - IP-CIDR,8.8.8.8/32,REJECT,no-resolve
+  - IP-CIDR,8.8.4.4/32,REJECT,no-resolve
+  - IP-CIDR,1.1.1.1/32,REJECT,no-resolve
+
+  # 1. 大体积更新包、下载分发域名及 EA 流量优先走【机场分流】省住宅流量
+  - DOMAIN-SUFFIX,gvt1.com,机场分流
+  - DOMAIN-SUFFIX,gvt2.com,机场分流
+  - DOMAIN-SUFFIX,gvt3.com,机场分流
+  - DOMAIN-SUFFIX,gvt6.com,机场分流
+  - DOMAIN-SUFFIX,signin.ea.com,机场分流
+  - DOMAIN-SUFFIX,accounts.ea.com,机场分流
+  - DOMAIN-SUFFIX,ea.com,机场分流
+  - DOMAIN-SUFFIX,eajoy.com,机场分流
+  - DOMAIN-SUFFIX,ea-services.com,机场分流
+
+  # 2. 全球所有国家谷歌支付、账号、验证、本地后缀及检测域名走【礼品卡付款】
+  - DOMAIN-REGEX,"^([a-zA-Z0-9-]+\\.)*google\\.(com?\\.)?[a-z]{2,3}$",礼品卡付款
+  - GEOSITE,google,礼品卡付款
+  - DOMAIN,ping0.cc,礼品卡付款
+  - DOMAIN,sspanel.net,礼品卡付款
+  - DOMAIN,ipip.la,礼品卡付款
+  - DOMAIN-SUFFIX,firebaseio.com,礼品卡付款
+  - DOMAIN-SUFFIX,acs.cupdapp.cn,礼品卡付款
+  - DOMAIN-KEYWORD,playbilling,礼品卡付款
+  - DOMAIN-KEYWORD,googlepay,礼品卡付款
+  - DOMAIN-KEYWORD,inappbilling,礼品卡付款
+  - DOMAIN-KEYWORD,googleapis.cn,礼品卡付款
+  - DOMAIN-KEYWORD,orders-dra.iap.cloud.huawei,礼品卡付款
+  - DOMAIN-KEYWORD,iap-pay-dra.cloud.huawei,礼品卡付款
+
+  # 3. 其余所有流量走【机场分流】
+  - MATCH,机场分流
