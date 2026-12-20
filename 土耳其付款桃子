@@ -1,0 +1,189 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: Rule
+log-level: info
+external-controller: 127.0.0.1:9090
+
+dns:
+  enable: true
+  ipv6: false
+  default-nameserver:
+    - 223.5.5.5
+    - 114.114.114.114
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+
+proxy-providers:
+  机场:
+    type: http
+    url: "https://1.mjjcloud.top/opus/NDxUUVBFyUDcL9QA?ch=1"
+    interval: 86400
+    path: ./proxy_provider/jc.yaml
+    udp: true
+    health-check:
+      enable: true
+      interval: 600
+      url: http://connectivitycheck.platform.hicloud.com/generate_204
+
+proxies:
+  - name: "土耳其_1"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-50ad9748-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_2"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-a4i17edc-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_3"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-0a95d58h-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_4"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-2g63kkfb-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_5"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-2a9dggi1-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_6"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-hb1g9h88-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_7"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-kjjbgh51-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_8"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-572251dh-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_9"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-ebg52ebd-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+  - name: "土耳其_10"
+    type: socks5
+    server: v2.proxyempire.io
+    port: 5000
+    username: "r_5672e7fe66-country-tr-region-istanbul-asn-9121-sid-da2hk65e-ttl-25m"
+    password: "dc1b6adeec"
+    dialer-proxy: "机场中转"
+    udp: true
+
+proxy-groups:
+  - name: "机场中转"
+    type: select
+    use:
+      - "机场"
+  - name: "土耳其付款"
+    type: select
+    proxies:
+      - "土耳其_1"
+      - "土耳其_2"
+      - "土耳其_3"
+      - "土耳其_4"
+      - "土耳其_5"
+      - "土耳其_6"
+      - "土耳其_7"
+      - "土耳其_8"
+      - "土耳其_9"
+      - "土耳其_10"
+      - "机场中转"
+      - DIRECT
+
+  - name: "主线路"
+    type: select
+    proxies:
+      - "土耳其付款"
+      - "机场中转"
+      - DIRECT
+
+rules:
+    - DOMAIN-SUFFIX,gvt1.com,机场中转
+    - DOMAIN-SUFFIX,gvt2.com,机场中转
+    - DOMAIN-SUFFIX,gvt3.com,机场中转
+    - DOMAIN-SUFFIX,gvt6.com,机场中转
+    - DOMAIN-KEYWORD,play-lh.googleusercontent.com,机场中转
+    - DOMAIN-SUFFIX,signin.ea.com,机场中转
+    - DOMAIN-SUFFIX,accounts.ea.com,机场中转
+    - DOMAIN-SUFFIX,ea.com,机场中转
+    - DOMAIN-SUFFIX,eajoy.com,机场中转
+    - DOMAIN-SUFFIX,ea-services.com,机场中转
+    - DOMAIN,pay.google.com,土耳其付款
+    - DOMAIN,payments.google.com,土耳其付款
+    - DOMAIN,wallet.google.com,土耳其付款
+    - DOMAIN-SUFFIX,pay.google,土耳其付款
+    - DOMAIN-SUFFIX,wallet.google,土耳其付款
+    - DOMAIN-KEYWORD,playbilling,土耳其付款
+    - DOMAIN-KEYWORD,googlepay,土耳其付款
+    - DOMAIN-KEYWORD,inappbilling,土耳其付款
+    - DOMAIN-KEYWORD,checkout,土耳其付款
+    - DOMAIN-KEYWORD,payment,土耳其付款
+    - DOMAIN-KEYWORD,billing,土耳其付款
+    - DOMAIN-KEYWORD,redeem,土耳其付款
+    - DOMAIN,accounts.google.com,土耳其付款
+    - DOMAIN,families.google.com,土耳其付款
+    - DOMAIN,myaccount.google.com,土耳其付款
+    - DOMAIN-KEYWORD,families.google,土耳其付款
+    - DOMAIN,passkeys.google.com,土耳其付款
+    - DOMAIN,policies.google.com,土耳其付款
+    - DOMAIN,play.google.com,土耳其付款
+    - DOMAIN-KEYWORD,play.googleapis.com,土耳其付款
+    - DOMAIN-KEYWORD,play-fe.googleapis.com,土耳其付款
+    - DOMAIN-SUFFIX,google.com,土耳其付款
+    - DOMAIN-SUFFIX,googleapis.com,土耳其付款
+    - DOMAIN-SUFFIX,googleusercontent.com,土耳其付款
+    - DOMAIN-SUFFIX,gstatic.com,土耳其付款
+    - DOMAIN-SUFFIX,g.co,土耳其付款
+    - DOMAIN-SUFFIX,ggpht.com,土耳其付款
+    - DOMAIN-SUFFIX,android.com,土耳其付款
+    - DOMAIN,mtalk.google.com,土耳其付款
+    - DOMAIN-SUFFIX,firebaseio.com,土耳其付款
+    - DOMAIN-KEYWORD,googleapis.cn,土耳其付款
+    - DOMAIN-KEYWORD,gmail,土耳其付款
+    - DOMAIN,ping0.cc,土耳其付款
+    - DOMAIN,sspanel.net,土耳其付款
+    - DOMAIN-KEYWORD,orders-dra.iap.cloud.huawei,土耳其付款
+    - DOMAIN-SUFFIX,acs.cupdapp.cn,土耳其付款
+    - DOMAIN-KEYWORD,iap-pay-dra.cloud.huawei,土耳其付款
+    - DOMAIN,ipip.la,土耳其付款
+    - MATCH,机场中转
