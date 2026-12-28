@@ -18,7 +18,7 @@ dns:
 proxy-providers:
   机场:
     type: http
-    url: "https://ocmwr.no-mad-sub.one/link/Z7v9bsLFqKWZDL81?clash=3&extend=1"
+    url: "https://cdn.zenithgrid.co/?L2Rvd25sb2FkQ29uZmlnL0NsYXNoLmFzcHg/ZXE9d2luZG93cyZ1cms9YWM2YzFlNzUtY2MzZS00ODQzLTllYTEtOWJmNDdiMGVjOWQ2Jm1tPTI0OTA2NCZrdG1tPWVlbkZxdm50ZWI4N0RhUzRWNUdHNFElM2QlM2QmNjVi"
     interval: 86400
     path: ./proxy_provider/jc.yaml
     udp: true
