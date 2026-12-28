@@ -18,7 +18,7 @@ dns:
 proxy-providers:
   机场:
     type: http
-    url: "https://cdn.zenithgrid.co/?L2Rvd25sb2FkQ29uZmlnL0NsYXNoLmFzcHg/ZXE9d2luZG93cyZ1cms9YWM2YzFlNzUtY2MzZS00ODQzLTllYTEtOWJmNDdiMGVjOWQ2Jm1tPTI0OTA2NCZrdG1tPWVlbkZxdm50ZWIlMmY5UGNwN3lNY20yQSUzZCUzZCYzM2E3MjVjYTZlYTI0M2VhODM3YmRkZTg4ZjU2ZA=="
+    url: "https://cdn.zenithgrid.co/?L2Rvd25sb2FkQ29uZmlnL0NsYXNoLmFzcHg/ZXE9d2luZG93cyZ1cms9YWM2YzFlNzUtY2MzZS00ODQzLTllYTEtOWJmNDdiMGVjOWQ2Jm1tPTI0OTA2NCZrdG1tPWVlbkZxdm50ZWI5RHAxZmJTcEhjWUElM2QlM2QmNDhiZTBhYTY="
     interval: 86400
     path: ./proxy_provider/jc.yaml
     udp: true
