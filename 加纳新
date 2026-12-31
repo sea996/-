@@ -18,7 +18,7 @@ dns:
 proxy-providers:
   机场:
     type: http
-    url: "https://cdn.zenithgrid.co/?L2Rvd25sb2FkQ29uZmlnL0NsYXNoLmFzcHg/ZXE9d2luZG93cyZ1cms9YWM2YzFlNzUtY2MzZS00ODQzLTllYTEtOWJmNDdiMGVjOWQ2Jm1tPTI0OTA2NCZrdG1tPU5PT0RQJTJmTTVITjRwaFU0UThYSms3QSUzZCUzZCYwYTM0ZDk5NWExNTU0OQ=="
+    url: "https://cdn.zenithgrid.co/?L2Rvd25sb2FkQ29uZmlnL0NsYXNoLmFzcHg/ZXE9d2luZG93cyZ1cms9YWM2YzFlNzUtY2MzZS00ODQzLTllYTEtOWJmNDdiMGVjOWQ2Jm1tPTI0OTA2NCZrdG1tPU5PT0RQJTJmTTVITjRUeHIlMmZmYXhiQzJRJTNkJTNkJjlh"
     interval: 86400
     path: ./proxy_provider/jc.yaml
     udp: true
@@ -30,81 +30,81 @@ proxy-providers:
 proxies:
   - name: "加纳_1"
     type: socks5
-    server: 106.75.134.163
-    port: 1000
-    username: "b842175d-6292d2e3-aa2a16"
+    server: 35.240.134.48
+    port: 820
+    username: "b842175d-6292d2e3-39963e"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_2"
     type: socks5
-    server: 106.75.134.163
-    port: 1001
-    username: "b842175d-6292d2e3-525584"
+    server: 35.240.134.48
+    port: 825
+    username: "b842175d-6292d2e3-702986"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_3"
     type: socks5
-    server: 106.75.134.163
-    port: 1002
-    username: "b842175d-6292d2e3-48ded1"
+    server: 35.240.134.48
+    port: 809
+    username: "b842175d-6292d2e3-27fa41"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_4"
     type: socks5
-    server: 106.75.134.163
-    port: 1003
-    username: "b842175d-6292d2e3-790568"
+    server: 35.240.134.48
+    port: 816
+    username: "b842175d-6292d2e3-99f611"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_5"
     type: socks5
-    server: 106.75.134.163
-    port: 1004
-    username: "b842175d-6292d2e3-6a2f39"
+    server: 35.240.134.48
+    port: 824
+    username: "b842175d-6292d2e3-14cc06"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_6"
     type: socks5
-    server: 106.75.134.163
-    port: 1005
-    username: "b842175d-6292d2e3-365b5a"
+    server: 35.240.134.48
+    port: 814
+    username: "b842175d-6292d2e3-1cd048"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_7"
     type: socks5
-    server: 106.75.134.163
-    port: 1006
-    username: "b842175d-6292d2e3-af0be8"
+    server: 35.240.134.48
+    port: 813
+    username: "b842175d-6292d2e3-aae675"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_8"
     type: socks5
-    server: 106.75.134.163
-    port: 1007
-    username: "b842175d-6292d2e3-2dbd4d"
+    server: 35.240.134.48
+    port: 830
+    username: "b842175d-6292d2e3-0140a9"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_9"
     type: socks5
-    server: 106.75.134.163
-    port: 1008
-    username: "b842175d-6292d2e3-5802f5"
+    server: 35.240.134.48
+    port: 803
+    username: "b842175d-6292d2e3-cada95"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
   - name: "加纳_10"
     type: socks5
-    server: 106.75.134.163
-    port: 1009
-    username: "b842175d-6292d2e3-7b4aa0"
+    server: 35.240.134.48
+    port: 829
+    username: "b842175d-6292d2e3-bb33d3"
     password: "wifi-gh-10--"
     dialer-proxy: "机场中转"
     udp: true
